@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Blog de Hardware</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            color: #222;
+        }
+
+        header {
+            background-color: #1a1a2e;
+            color: white;
+            padding: 20px 40px;
+        }
+
+        header h1 {
+            font-size: 28px;
+        }
+
+        header p {
+            font-size: 14px;
+            color: #aaa;
+            margin-top: 5px;
+        }
+
+        nav {
+            background-color: #16213e;
+            padding: 10px 40px;
+        }
+
+        nav a {
+            color: #e0e0e0;
+            text-decoration: none;
+            margin-right: 20px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #00b4d8;
+        }
+
+        .container {
+            display: flex;
+            max-width: 1100px;
+            margin: 30px auto;
+            gap: 20px;
+            padding: 0 20px;
+        }
+
+        main {
+            flex: 3;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        section h2 {
+            font-size: 20px;
+            border-bottom: 2px solid #00b4d8;
+            padding-bottom: 6px;
+            margin-bottom: 15px;
+        }
+
+        article {
+            background-color: white;
+            border-radius: 6px;
+            padding: 20px;
+            margin-bottom: 15px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+        }
+
+        article h3 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: #1a1a2e;
+        }
+
+        article p {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #444;
+        }
+
+        aside {
+            flex: 1;
+            background-color: white;
+            border-radius: 6px;
+            padding: 20px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+            height: fit-content;
+        }
+
+        aside h3 {
+            font-size: 16px;
+            margin-bottom: 12px;
+            color: #1a1a2e;
+            border-bottom: 2px solid #00b4d8;
+            padding-bottom: 6px;
+        }
+
+        aside ul {
+            list-style: none;
+            font-size: 14px;
+            color: #444;
+        }
+
+        aside ul li {
+            padding: 5px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        footer {
+            background-color: #1a1a2e;
+            color: #aaa;
+            text-align: center;
+            padding: 20px;
+            font-size: 13px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>HardwareBlog</h1>
+    <p>Tudo sobre peças, builds e tecnologia</p>
+</header>
+
+<nav>
+    <a href="#">Início</a>
+    <a href="#">Processadores</a>
+    <a href="#">Placas de Vídeo</a>
+    <a href="#">Armazenamento</a>
+    <a href="#">Periféricos</a>
+</nav>
+
+<div class="container">
+    <main>
+        <section id="processadores">
+            <h2>Processadores</h2>
+
+            <article>
+                <h3>AMD Ryzen 9 5900X ainda vale a pena em 2025?</h3>
+                <p>
+                    Lançado em 2020, o Ryzen 9 5900X com seus 12 núcleos e 24 threads segue sendo uma escolha sólida para quem
+                    precisa de desempenho em produtividade e jogos. Com os preços caindo bastante após o lançamento da série 7000,
+                    hoje ele representa um custo-benefício difícil de ignorar, principalmente para quem já tem plataforma AM4.
+                </p>
+            </article>
+
+            <article>
+                <h3>Intel Core Ultra série 200: o que mudou?</h3>
+                <p>
+                    A Intel reformulou bastante sua linha com a chegada dos processadores Arrow Lake. A nova arquitetura traz
+                    melhorias na eficiência energética e um novo design de pacote, mas o desempenho em jogos ainda gera debates
+                    entre os entusiastas. Vale acompanhar os benchmarks antes de tomar uma decisão.
+                </p>
+            </article>
+        </section>
+
+        <section id="placas-de-video">
+            <h2>Placas de Vídeo</h2>
+
+            <article>
+                <h3>RTX 3080 vs RX 7800 XT: qual faz mais sentido hoje?</h3>
+                <p>
+                    Com o mercado de usados aquecido, muita gente está em dúvida entre pegar uma RTX 3080 de segunda mão ou
+                    uma RX 7800 XT nova. A AMD leva vantagem em rasterização e consome menos energia, mas a NVIDIA ainda domina
+                    em recursos como DLSS 3 e ray tracing. Tudo depende do uso e do orçamento disponível.
+                </p>
+            </article>
+
+            <article>
+                <h3>VRAM importa mais do que nunca</h3>
+                <p>
+                    Jogos modernos como Alan Wake 2 e Cyberpunk 2077 com mods estão exigindo cada vez mais memória de vídeo.
+                    Placas com 8 GB de VRAM já começam a mostrar limitações em resoluções acima de 1080p com texturas altas.
+                    Na hora de escolher uma GPU, vale considerar modelos com pelo menos 12 GB para ter uma vida útil mais longa.
+                </p>
+            </article>
+        </section>
+    </main>
+
+    <aside>
+        <h3>Populares esta semana</h3>
+        <ul>
+            <li>Guia completo para montar um PC em 2025</li>
+            <li>Como fazer undervolt na sua GPU</li>
+            <li>SSD NVMe Gen 5: vale o preço?</li>
+            <li>Melhores coolers para AM5</li>
+            <li>DDR5 vs DDR4: diferença real nos jogos</li>
+        </ul>
+
+        <h3 style="margin-top: 20px;">Tags</h3>
+        <ul>
+            <li>CPU</li>
+            <li>GPU</li>
+            <li>Memória RAM</li>
+            <li>Fonte de Alimentação</li>
+            <li>Build</li>
+        </ul>
+    </aside>
+</div>
+
+<footer>
+    <p>Blog criado para fins educacionais – Programação Web II</p>
+    <p>&copy; 2025 HardwareBlog</p>
+</footer>
+
+</body>
+</html>
